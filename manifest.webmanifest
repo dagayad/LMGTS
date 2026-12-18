@@ -1,6 +1,6 @@
 {
-  "name": "Classroom — Private Learning Portal",
-  "short_name": "Classroom",
+  "name": "DS Academy by LMGTS — Private Learning Portal",
+  "short_name": "DS Academy",
   "description": "Lessons, papers, quizzes and notices for your class.",
   "start_url": "./",
   "scope": "./",
