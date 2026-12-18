@@ -4,7 +4,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://www.google.com https://www.youtube.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com wss://*.googleapis.com https://www.gstatic.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
-<meta name="description" content="DS Academy by LMGTS - Private Learning Portal">
+<meta name="description" content="OnCl Classroom | Your Online Learning Portal">
 <meta name="theme-color" content="#0b1020">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -13,9 +13,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="apple-mobile-web-app-title" content="DS Academy">
+<meta name="apple-mobile-web-app-title" content="OnCl Classroom">
 <script>if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});}</script>
-<title>DS Academy by LMGTS — Commerce Stream</title>
+<title>OnCl Classroom | Your Online Learning Portal</title>
 <style>
 :root {
   --bg: #0b1020;
@@ -1887,8 +1887,8 @@ input[type="radio"]{-webkit-appearance:radio;appearance:auto;}
 </head>
 <body>
 <div id="loginScreen" class="screen login-wrap">
-  <aside class="login-hero" aria-label="About DS Academy">
-    <span class="eyebrow">DS ACADEMY · BY LMGTS</span>
+  <aside class="login-hero" aria-label="About OnCl Classroom">
+    <span class="eyebrow">ONCL CLASSROOM</span>
     <h1>Commerce, taught in a clear, step-by-step path.</h1>
     <p class="muted">Video lessons, past papers, quizzes and announcements for A/L Commerce students, all in one private portal.</p>
     <ul class="feature-list">
@@ -1898,7 +1898,7 @@ input[type="radio"]{-webkit-appearance:radio;appearance:auto;}
     </ul>
   </aside>
   <div class="login-card">
-    <div class="brand"><div class="brandmark">DS</div><span style="white-space:nowrap">DS Academy<small class="muted" style="display:block;font-size:12px;font-weight:500;margin-top:2px">by LMGTS</small></span></div>
+    <div class="brand"><div class="brandmark">OC</div><span style="white-space:nowrap">OnCl Classroom<small class="muted" style="display:block;font-size:12px;font-weight:500;margin-top:2px">Your Online Learning Portal</small></span></div>
     <div class="login-mini" style="margin:4px 0 18px;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,rgba(109,141,255,.18),rgba(66,214,199,.12));border:1px solid var(--line)"><div class="pill" style="margin-bottom:8px">COMMERCE STREAM</div><strong style="font-size:17px;display:block">Learn Commerce online, one lesson at a time.</strong><span class="small muted">Video lessons, papers, quizzes and announcements for your A/L classes.</span></div>
     <div style="display:flex;gap:10px;margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:16px">
       <button type="button" id="loginTabBtn" class="btn btn-secondary" style="flex:1;border:none;background:transparent;color:#e9efff;border-bottom:2px solid var(--blue);padding:8px 0;border-radius:0">Login</button>
@@ -1939,7 +1939,7 @@ input[type="radio"]{-webkit-appearance:radio;appearance:auto;}
 
 <div id="appScreen" class="app hidden">
   <aside id="sidebar" class="sidebar" role="navigation">
-    <div class="brand"><div class="brandmark">DS</div><span style="white-space:nowrap">DS Academy<small class="muted" style="display:block;font-size:12px;font-weight:500;margin-top:2px">by LMGTS</small></span></div>
+    <div class="brand"><div class="brandmark">OC</div><span style="white-space:nowrap">OnCl Classroom<small class="muted" style="display:block;font-size:12px;font-weight:500;margin-top:2px">Your Online Learning Portal</small></span></div>
     <div><div class="side-label">LEARNING SPACE</div><nav id="nav" class="nav" aria-label="Main navigation"></nav></div>
     <div class="sidebar-bottom">
       <div class="student-chip"><div class="avatar" id="sideAvatar">S</div><div><strong id="sideName">Student</strong><div class="small muted" id="sideRole">Student account</div></div></div>
@@ -1950,7 +1950,7 @@ input[type="radio"]{-webkit-appearance:radio;appearance:auto;}
   <main class="main" role="main">
     <header class="topbar"><div style="display:flex;align-items:center;gap:12px;flex:1;min-width:0"><button id="menuBtn" class="btn btn-secondary mobile-menu" aria-label="Open menu">☰</button><div style="min-width:0;flex:1"><h1 id="pageTitle">Overview</h1><div class="muted small" id="pageSub">Your learning space</div></div></div><div class="top-right"><span class="pill" id="rolePill">STUDENT</span><div class="avatar" id="topAvatar">S</div></div></header>
     <div id="pageContent"></div>
-    <div class="footer-note" id="supportFooter">DS Academy by LMGTS • Private learning portal</div>
+    <div class="footer-note" id="supportFooter">OnCl Classroom • Your Online Learning Portal</div>
   </main>
 </div>
 <div id="modalRoot"></div><div id="toastRoot"></div>
@@ -2241,7 +2241,7 @@ function enterApp(user){
     if(content)content.innerHTML='<section class="welcome"><div class="pill">SIGNED IN</div><h2>Welcome to your classroom.</h2><p class="muted">Your account is signed in, but one dashboard component could not load. Please refresh the page. If this continues, contact the administrator.</p><button class="btn btn-primary" id="retryDashboard">Reload dashboard</button></section>';
     if($('#retryDashboard'))$('#retryDashboard').onclick=()=>{try{renderNav();renderPage()}catch(e){console.error('Dashboard retry failed:',e);toast('Dashboard is still having a problem. Please refresh the page.')}};
     if(nav)nav.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{activePage=b.dataset.page;try{renderNav();renderPage()}catch(e){console.error('Page rendering error:',e);toast('This page could not load. Please refresh.')}});
-    setTitle('DS Academy','Signed in');
+    setTitle('OnCl Classroom','Signed in');
   }
   if(!saveDB())console.warn('Could not save last login time; login reminders may repeat.');
   if(pendingLoginUpdates.length){const count=pendingLoginUpdates.length;toast(`${count} new update${count===1?'':'s'} since your last login — check Notifications/Messages, Exams and Quiz.`);}
@@ -2547,7 +2547,7 @@ function renderSupportFooter(){
  const raw=String(db.settings?.whatsappNumber||'+94 xx xxx xxxx').trim();
  const digits=raw.replace(/\D/g,'');
  const usable=digits.length>=8 && !/x/i.test(raw);
- el.innerHTML=`<div>DS Academy by LMGTS • Private learning portal</div><div style="margin-top:8px"><strong>24x7 Support Whatsapp Number</strong> <a href="https://wa.me/${usable?digits:''}" ${usable?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true" onclick="return false"'} style="color:var(--cyan);text-decoration:underline">${esc(raw)}</a></div>`;
+ el.innerHTML=`<div>OnCl Classroom • Your Online Learning Portal</div><div style="margin-top:8px"><strong>24x7 Support Whatsapp Number</strong> <a href="https://wa.me/${usable?digits:''}" ${usable?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true" onclick="return false"'} style="color:var(--cyan);text-decoration:underline">${esc(raw)}</a></div>`;
 }
 
 function welcomeStyle(){
@@ -2587,7 +2587,7 @@ function renderSettings(){
  if(isOwnerAdmin()){
   $('#christmasThemeToggle').onchange=e=>{db.settings=db.settings||{};db.settings.christmasThemeEnabled=!!e.target.checked;if(!saveDB()){e.target.checked=!e.target.checked;db.settings.christmasThemeEnabled=!!e.target.checked;return alert('Could not save the theme setting in this browser.');}applyChristmasTheme();renderSettings();toast(db.settings.christmasThemeEnabled?'Christmas theme enabled for the LMS':'Christmas theme turned off');};
   $('#ownerAccountForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.currentTarget),name=String(f.get('name')||'').trim(),username=String(f.get('username')||'').trim(),password=String(f.get('password')||'');if(!name||!username)return alert('Name and username are required.');if(db.users.some(u=>u.id!==session.id&&String(u.username).toLowerCase()===username.toLowerCase()))return alert('That username is already in use.');if(password&&password.length<4)return alert('Password must be at least 4 characters.');const u=db.users.find(x=>x.id===session.id);Object.assign(u,{name,username,isOwner:true,role:'admin'});if(password)fbNoPwChange();session=u;if(!saveDB())return alert('Could not save account settings.');$('#sideName').textContent=u.name;renderNav();renderPage();toast('Owner account updated');};
-  $('#backupDataBtn').onclick=()=>{try{const payload={app:'DS Academy LMS',formatVersion:1,createdAt:new Date().toISOString(),data:db};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='classroom-lms-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Backup downloaded');}catch(err){console.error(err);alert('Backup failed. Please try again.');}};
+  $('#backupDataBtn').onclick=()=>{try{const payload={app:'OnCl Classroom',formatVersion:1,createdAt:new Date().toISOString(),data:db};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='classroom-lms-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Backup downloaded');}catch(err){console.error(err);alert('Backup failed. Please try again.');}};
   $('#restoreDataBtn').onclick=()=>$('#restoreDataFile').click();
   $('#restoreDataFile').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;try{const parsed=JSON.parse(await file.text());const incoming=parsed?.data||parsed;if(!incoming||!Array.isArray(incoming.users)||!Array.isArray(incoming.courses)||!Array.isArray(incoming.lessons)||!Array.isArray(incoming.papers))throw new Error('This does not look like a valid Classroom LMS backup.');if(!confirm('Restore this backup? Current classroom data will be replaced. Download a backup of current data first if you may need it.')){e.target.value='';return;}const owner=db.users.find(u=>u.id===session.id)||db.users.find(isOwnerAdminUser);if(!owner)throw new Error('Could not find the current owner account.');incoming.users=incoming.users.filter(u=>u.id!==owner.id&&String(u.username||'').toLowerCase()!==String(owner.username||'').toLowerCase()&&!u.isOwner);incoming.users.push(owner);incoming.settings={...(incoming.settings||{}),whatsappNumber:incoming.settings?.whatsappNumber||db.settings?.whatsappNumber||'+94 75 510 3772'};db=incoming;if(!saveDB())throw new Error('Could not save restored data in this browser. Check browser storage and try again.');alert('Backup restored successfully. The current Dasun owner account was kept. The page will reload now.');window.location.reload();}catch(err){console.error(err);alert('Restore failed: '+(err?.message||'Invalid backup file.'));}finally{e.target.value='';}};
   $('#resetAllDataBtn').onclick=()=>{const typed=prompt('This will delete classroom records. To continue, type RESET');if(typed!=='RESET')return alert('Reset cancelled. Nothing was changed.');if(!confirm('Final confirmation: permanently clear classroom records in this browser? Your Dasun owner account will be kept.'))return;const owner=db.users.find(u=>u.id===session.id)||db.users.find(isOwnerAdminUser);const whatsapp=db.settings?.whatsappNumber||'+94 75 510 3772';const fresh=JSON.parse(JSON.stringify(seed));fresh.users=owner?[{...owner,isOwner:true,role:'admin'}]:[];fresh.courses=[];fresh.lessons=[];fresh.papers=[];fresh.quizzes=[];fresh.exams=[];fresh.marks=[];fresh.fees=[];fresh.deliveries=[];fresh.messages=[];fresh.notifications=[];fresh.extras=[];fresh.calendarEvents=[];fresh.registrationRequests=[];fresh.lessonProgress={};fresh.studentCourseAccess={};fresh.teacherCourseAccess={};fresh.adminCourseAccess={};fresh.settings={...(fresh.settings||{}),whatsappNumber:whatsapp};db=fresh;if(!saveDB())return alert('Reset could not be saved. Browser storage may be unavailable.');alert('Classroom data has been reset. Your Dasun owner account was kept.');window.location.reload();};
